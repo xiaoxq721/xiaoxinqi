@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+build_*/
+dist/
+dist_*/
+spec*/
+*.spec
+*.log
+build_last.log
